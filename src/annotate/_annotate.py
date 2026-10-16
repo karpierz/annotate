@@ -1,10 +1,12 @@
 # Copyright (c) 2012 Adam Karpierz
 # SPDX-License-Identifier: Zlib
 
+from __future__ import annotations
+
+__all__ = ("annotate",)
+
 from typing import TypeAlias, Any
 from collections.abc import Callable
-
-__all__ = ('annotate',)
 
 AnyCallable: TypeAlias = Callable[..., Any]
 

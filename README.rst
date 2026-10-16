@@ -35,20 +35,20 @@ Examples
       """Java Array"""
 
       @classmethod
-      @annotate('JArray', size=Union[int, long])
+      @annotate("JArray", size=Union[int, long])
       def newBooleanArray(cls, size):
           ...
       ...
       @classmethod
-      @annotate('JArray', size=Union[int, long])
+      @annotate("JArray", size=Union[int, long])
       def newDoubleArray(cls, size):
           ...
       @classmethod
-      @annotate('JArray', size=Union[int, long])
+      @annotate("JArray", size=Union[int, long])
       def newStringArray(cls, size):
           ...
       @classmethod
-      @annotate('JArray', size=Union[int, long], component_class=JClass)
+      @annotate("JArray", size=Union[int, long], component_class=JClass)
       def newObjectArray(cls, size, component_class):
           ...
 
@@ -105,17 +105,17 @@ Examples
       def setObject(self, idx, val):
           ...
 
-      @annotate('JArray', start=int, stop=int, step=int)
+      @annotate("JArray", start=int, stop=int, step=int)
       def getBooleanSlice(self, start, stop, step):
           ...
       ...
-      @annotate('JArray', start=int, stop=int, step=int)
+      @annotate("JArray", start=int, stop=int, step=int)
       def getDoubleSlice(self, start, stop, step):
           ...
-      @annotate('JArray', start=int, stop=int, step=int)
+      @annotate("JArray", start=int, stop=int, step=int)
       def getStringSlice(self, start, stop, step):
           ...
-      @annotate('JArray', start=int, stop=int, step=int)
+      @annotate("JArray", start=int, stop=int, step=int)
       def getObjectSlice(self, start, stop, step):
           ...
 
